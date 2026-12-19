@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "User Dashboard";
+}
+
+<h1>SafeVault User Dashboard</h1>
+
+<p>Welcome, @User.Identity?.Name!</p>
+
+<p>You are logged in as a regular user.</p>
+
+<hr />
+
+<form asp-controller="Account"
+      asp-action="Logout"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <button type="submit">
+        Logout
+    </button>
+
+</form>

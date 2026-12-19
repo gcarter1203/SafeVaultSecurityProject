@@ -1,0 +1,15 @@
+<h1>SafeVault Admin Dashboard</h1>
+
+<p>Welcome to the administrator dashboard.</p>
+
+<p>You have permission to access administrative features.</p>
+
+<form asp-controller="Account"
+      asp-action="Logout"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <button type="submit">Logout</button>
+
+</form>
